@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Ball Balancer System",
+    "course": "MECH 304 - Dynamic Modeling and Control",
+    "description": "Designed and simulated a PD-controlled ball balancer system in MATLAB/Simulink by deriving the transfer function, selecting controller gains with root-locus analysis, and evaluating disturbance rejection.",
+    "pdf": "/pdfs/mech304-ball-balancer-system.pdf",
+    "thumbnail": "/thumbnails/mech304-ball-balancer-system.png"
+  },
+  {
+    "title": "Space Shuttle SRB Hold-Down Bolt Selection",
+    "course": "MECH 303 - Machine Design",
+    "description": "Performed static and finite-element analysis of Space Shuttle SRB hold-down bolts under thrust and structural loading, including bolt sizing, pretension checks, and ANSYS stress/deformation evaluation.",
+    "pdf": "/pdfs/mech303-space-shuttle-srb-hold-down-bolt-selection.pdf",
+    "thumbnail": "/thumbnails/mech303-space-shuttle-srb-hold-down-bolt-selection.png"
+  },
+  {
+    "title": "Diver Finder V.1: Underwater Drone for Search and Rescue",
+    "course": "MECH 491 - Engineering Design Project",
+    "description": "Designed and prototyped a low-cost underwater search-and-rescue drone integrating CAD-based mechanical design, buoyancy control, waterproofing, magnetic torque transfer, and AI-supported camera detection.",
+    "pdf": "/pdfs/mech491-diver-finder-underwater-drone-search-rescue.pdf",
+    "thumbnail": "/thumbnails/mech491-diver-finder-underwater-drone-search-rescue.png"
+  },
+  {
+    "title": "Crack Detection Using Image Classification",
+    "course": "MECH 430 - Artificial Intelligence in Metallurgy",
+    "description": "Developed an image-classification workflow for detecting and classifying crack severity on metal surfaces using ANSYS-generated crack-growth data, preprocessing, augmentation, and CNN-based learning.",
+    "pdf": "/pdfs/mech430-crack-detection-image-classification.pdf",
+    "thumbnail": "/thumbnails/mech430-crack-detection-image-classification.png"
+  },
+  {
+    "title": "Fluid Flow through a Valvular Conduit",
+    "course": "MECH 301 - Fluid Mechanics, CFD Project II",
+    "description": "Simulated forward and reverse flow through a Tesla valve using ANSYS Fluent, comparing pressure drop, velocity fields, turbulence models, and geometry-dependent diodicity.",
+    "pdf": "/pdfs/mech301-cfd-tesla-valve-valvular-conduit.pdf",
+    "thumbnail": "/thumbnails/mech301-cfd-tesla-valve-valvular-conduit.png"
+  },
+  {
+    "title": "Fluid Flow through an Expansion in a Circular Pipe",
+    "course": "MECH 301 - Fluid Mechanics, CFD Project I",
+    "description": "Modeled flow through a circular pipe expansion in ANSYS Fluent to study pressure loss, recirculation zones, grid convergence, and validation against analytical and experimental references.",
+    "pdf": "/pdfs/mech301-cfd-pipe-expansion.pdf",
+    "thumbnail": "/thumbnails/mech301-cfd-pipe-expansion.png"
+  }
+]
